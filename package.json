@@ -9,6 +9,7 @@
     "build:dev": "node scripts/generate-sitemap.mjs && vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
+    "check": "eslint . && tsc --noEmit && bun test",
     "format": "prettier --write .",
     "og": "node scripts/build-og-image.mjs"
   },
